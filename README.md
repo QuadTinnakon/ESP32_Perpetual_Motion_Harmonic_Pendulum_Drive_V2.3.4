@@ -7,6 +7,8 @@
 • Hall Effect Sensor (เช่น A3144): ต่อเข้าขา GPIO 27 (ตั้งค่า INPUT_PULLUP ไว้ในโค้ดแล้ว หากใช้แบบโมดูล 3 ขา ต่อ VCC 3.3V, GND, OUT -> GPIO 27)
 • Drive Coil (ผ่าน MOSFET เช่น IRLZ44N / AOD4184): ต่อขา Gate เข้า GPIO 26 (ควรมีตัวต้านทาน 100Ω อนุกรมที่ขา Gate, 10kΩ Pull-down ลง GND และไดโอด 1N4007 คร่อมขดลวดป้องกันไฟย้อนกลับ)
 
+<img width="1152" height="864" alt="image_1ae347ae" src="https://github.com/user-attachments/assets/c5d32303-7818-4d86-b9f6-abef67f786b8" />
+
 2. โค้ด Arduino C++ สำหรับ ESP32
 
 #include <WiFi.h>
