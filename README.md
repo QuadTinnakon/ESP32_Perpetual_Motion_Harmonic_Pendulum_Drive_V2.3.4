@@ -44,4 +44,4 @@ https://quad3d-tin.lnwshop.com/contactus
 อีเมล	tinnakon_za@hotmail.com
 facebook.com/tinnakonza
 youtube.com/user/tinnakon6094
-<img width="236" height="220" alt="6a" src="https://github.com/user-attachments/assets/8800f3cd-5a2c-4a91-a1cc-03c5dfed42e1" />
+<img width="220" height="220" alt="6a" src="https://github.com/user-attachments/assets/8800f3cd-5a2c-4a91-a1cc-03c5dfed42e1" />
