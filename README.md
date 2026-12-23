@@ -1,3 +1,9 @@
+ระบบขับเคลื่อนเพนดูลัมแบบปรับความถี่ได้ โมดูลรักษาจังหวะเพนดูลัมไร้หยุด จำลองการเคลื่อนที่ต่อเนื่องไม่รู้จบ
+
+Perpetual-Motion Simulation Drive • Tunable Harmonic Pendulum Drive
+
+ESP32_Perpetual_Motion_Harmonic_Pendulum_Drive_V2.3.4
+
 โค้ดด้านล่างนี้รวมทั้ง 2 โหมดการทำงาน ไว้ในตัวเดียวสำหรับ ESP32 พร้อมหน้า Web UI ควบคุมแบบเรียลไทม์ เพื่อให้ปรับจูนความถี่ แรงผลัก และจังหวะเฟสได้ทันทีผ่านมือถือ หรือคอมพิวเตอร์
 
 <img width="1152" height="864" alt="image_c05eba93" src="https://github.com/user-attachments/assets/ae48404e-6668-48b2-95f2-5aade47d8762" />
