@@ -37,3 +37,11 @@ const char* password = "";              // เว้นว่างไว้เ�
 • เพิ่มโหมดพิเศษ: เช่น โหมดสลับขั้วดูด-ผลัก (ใช้ H-Bridge L298N / DRV8833) หรือโหมดสุ่มจังหวะผลักเพื่อกระตุ้นความอลวน (Chaos Mode)
 
 • การแสดงผลบนตัวเครื่อง: เพิ่มโค้ดแสดงค่าความถี่และสถานะบนจอ OLED (I2C) หรือเพิ่มปุ่มกด/ตัวต้านทานปรับค่าได้ (Potentiometer) โดยไม่ต้องใช้ WiFi
+
+https://quad3d-tin.lnwshop.com/contactus
+
+เบอร์โทร	0860540582
+อีเมล	tinnakon_za@hotmail.com
+facebook.com/tinnakonza
+youtube.com/user/tinnakon6094
+<img width="266" height="220" alt="6a" src="https://github.com/user-attachments/assets/8800f3cd-5a2c-4a91-a1cc-03c5dfed42e1" />
