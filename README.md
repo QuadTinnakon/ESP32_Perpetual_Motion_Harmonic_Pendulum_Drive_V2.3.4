@@ -2,7 +2,7 @@
 
 Perpetual-Motion Simulation Drive • Tunable Harmonic Pendulum Drive
 
-ESP32_Perpetual_Motion_Harmonic_Pendulum_Drive_V2.3.4
+ESP32_Perpetual_Motion_Harmonic_Pendulum_Drive_V2.3.4    23-12-2569
 
 โค้ดด้านล่างนี้รวมทั้ง 2 โหมดการทำงาน ไว้ในตัวเดียวสำหรับ ESP32 พร้อมหน้า Web UI ควบคุมแบบเรียลไทม์ เพื่อให้ปรับจูนความถี่ แรงผลัก และจังหวะเฟสได้ทันทีผ่านมือถือ หรือคอมพิวเตอร์
 
