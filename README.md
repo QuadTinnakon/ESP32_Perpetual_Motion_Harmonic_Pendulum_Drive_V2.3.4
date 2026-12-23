@@ -15,7 +15,9 @@
 #include <WebServer.h>
 
 // ================= ตั้งค่า WiFi =================
+
 const char* ssid = "Pendulum_Drive_AP"; // ชื่อ WiFi ที่ ESP32 ปล่อยออกมา
+
 const char* password = "";              // เว้นว่างไว้เพื่อให้เชื่อมต่อได้ทันที
 
 
